@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <h2>this is forms tutorial</h2>
+    <form action="backend.php">
+        <label for="name">Name</label>
+        <div>
+             <input type="text" name="myName" id="name">
+        </div>
+        <br>
+        <div>
+            rollNo : <input type="text" name="myrollNo">
+        </div>
+        <br>
+        <div>
+            email : <input type="email" name="myEmail">
+        </div>
+        <br>
+        <div>
+            Date : <input type="date" name="myDate">
+        </div>
+        <br>
+        <div>
+            Number : <input type="number" name="myNumber">
+        </div>
+        <br>
+        <div>
+            Are you eligible? : <input type="checkbox" name="myEligibility">
+        </div>
+        <br>
+        <div>
+            gender : male : <input type="radio" name="myGender"> female : <input type="radio" name="myGender"> 
+        </div>
+        <br>
+        <div>
+            write about yourSelf : <br> <textarea name="myText" id="" cols="30" rows="10"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="car">Car</label>
+            <select name="myCar" id="car">
+            <option value="ind" selected>indica</option>
+            <option value="swf">swift</option>
+        </select>
+        </div>
+        <br>
+        <div>
+            <input type="submit" value="Submit">
+            <br><br>
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>

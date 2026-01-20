@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    background-image: url("https://media.istockphoto.com/id/1182956407/photo/abstract-polygonal-blue-background.webp?s=2048x2048&w=is&k=20&c=pshQ6S_9n2GTi242GrXFQRXqLpWrOmaU7douopYYclI=");
+    height: 720px;
+}
+ a{
+    text-decoration: none;
+    color: rgb(220, 168, 24);
+}
+ul{
+    list-style: none;
+    display: flex;
+    width: 200px;
+    justify-content: space-between;
+}
+p{
+    font-size: 1.5rem;
+    color: rgb(220, 168, 24);
+}

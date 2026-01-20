@@ -1,0 +1,55 @@
+/* section{
+    width: 150px;
+    height: 150px;
+    margin: 10px auto;
+    animation-duration: 1s;
+    animation-name: upward;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+}
+@keyframes upward {
+    100%{
+        transform: translateY(600px);
+    }
+}
+
+
+img{
+    width: 100%;
+    height: 100%;
+    animation-name: equalizer;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+
+@keyframes equalizer {
+
+    100%{
+        transform: rotateZ(2turn);
+    }
+} */
+
+section{
+    width: 150px;
+    height: 150px;
+    margin: 10px auto;
+    animation-name: bounce;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+}
+
+section img{
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes bounce {
+    100%{
+        transform: translateY(600px) rotateZ(2turn);
+    }
+}

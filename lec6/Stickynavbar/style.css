@@ -1,0 +1,36 @@
+section{
+    border: 2px solid black;
+    width: 50vw;
+    margin: 20px auto;
+    height: 500px;
+    overflow: scroll;
+}
+
+h1{
+    color: #fff;
+    border-top: 1px solid #717d85;
+    border-bottom: 1px solid #989ea4;
+    background: #b8c1c8;
+    right: 2px;
+    font:bold 18px/21px Helvetica, Arial,sans-serif;
+    margin: 0;
+    padding: 2px 0 0 12px;
+    position: sticky;
+    top: -1px;
+}
+ul{
+    list-style: none;
+    font: bold 20px/45px Helvetica,Arial,sans-serif;
+    margin: 0;
+    padding: 0 0 0 12px;
+    white-space: nowrap;
+}
+
+ul>li{
+    border-top: 1px solid #ccc;
+}
+
+section > div {
+    background: #fff;
+    padding: 24px 0 0 0;
+  }

@@ -1,0 +1,35 @@
+/* descendant combinator */
+
+article a{
+    color: rgb(43, 226, 147);
+}
+
+/* article div ul li a[href = "http://google.com"]{
+    color: brown;
+} */
+
+/*                   or               */
+
+li a[href = "http://google.com"]{
+    color: brown;
+}
+
+/* child combinator */
+
+ol>li{
+    border-top: 5px solid rgb(151, 80, 118);
+    color: chartreuse;
+}
+
+/* adjacent sibiling combinator */
+
+h2 + p{
+    color: crimson;
+}
+
+/* general sibling combinator */
+
+h2 ~ p{
+    text-decoration: line-through;   
+}
+

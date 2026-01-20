@@ -1,0 +1,9 @@
+figure button{
+    background-color: rgb(60, 218, 68);
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 5px 16px;
+    cursor: pointer;
+}

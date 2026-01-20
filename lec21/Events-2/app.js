@@ -1,0 +1,23 @@
+// const h1 = document.querySelector('h1');
+// h1.addEventListener('click',function(){
+//     const r = Math.floor(Math.random()*256);
+//     const g = Math.floor(Math.random()*256);
+//     const b = Math.floor(Math.random()*256);
+
+//     h1.style.background = `rgb(${r}, ${g}, ${b})`;
+// });
+
+
+function colorize(){
+    const r = Math.floor(Math.random()*256);
+    const g = Math.floor(Math.random()*256);
+    const b = Math.floor(Math.random()*256);
+
+    this.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+    
+}
+const button = document.querySelectorAll('button');
+for(let btn of button){
+    btn.addEventListener('click',colorize);
+}
+

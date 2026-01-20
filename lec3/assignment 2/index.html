@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background:rgb(182, 190, 190);">
+    <form action="" >
+        <h1>My Bio Data</h1>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <span>
+                <label for="firstName">First Name : </label>
+                <input type="text" placeholder="First Name" name="newName" id="firstName">
+            </span>
+            <span>
+                <label for="lastName">Last Name : </label>
+                <input type="text" placeholder="Last Name" name="newName2" id="lastName">
+            </span>
+            <br><br>
+            <div>
+                Gender : Male : <input type="radio" name="myGender"> Female : <input type="radio" name="myGender"> Other : <input type="radio" name="myGender">
+            </div>
+            <br>
+            <div>
+                <label for="date">Date of Birth : </label>
+                <input type="date" name="myDate" id="date">
+            </div>
+            <br>
+            <div>
+                <label for="email">E-Mail : </label>
+                <input type="email" placeholder="abc@email.com" id="email">
+            </div>
+            <br>
+            <div>
+                <label for="phone">Phone : </label>
+                <input type="tel" placeholder="+91" id="email">
+            </div>
+            <br>
+            <div>
+                <label for="height">Height : </label>
+                <input type="number" placeholder="Height in feet" id="height">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Education</legend>
+            <div>
+                <label for="school">School Name : </label>
+                <input type="text" placeholder="Your School Name" name="mySchool" id="school">
+            </div>
+            <br>
+            <div>
+                <label for="class">Class : </label>
+                <input type="number" placeholder="Your Class" id="class">
+            </div>
+            <br>
+            <div>
+                <label for="stream">Stream : </label>
+                <select name="myStream" id="stream">
+                    <option value="str" selected>Stream</option>
+                    <option value="com">Commerce</option>
+                    <option value="sci">Science</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="marksheet">Marksheet : </label>
+                <input type="file" name="myFile" placeholder="Choose file" id="marksheet">
+            </div>
+        </fieldset>
+        <br>
+         <button style="background: white;">Submit</button>  
+    </form>
+
+    
+</body>
+</html>
